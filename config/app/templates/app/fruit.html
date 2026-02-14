@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {{ title }} </title>
+</head>
+<body>
+
+    <h1 style=" color: rgb(26, 22, 2); text-align: center; background-color: rgb(230, 10, 10); box-shadow: 30px 10px 30px; border-radius: 40px 10px 40px 10px;"> Fruit Products  </h1>
+
+<br>
+
+    {% for fruit in products %}
+
+    <hr>
+        <ul>
+            <li><h3> Fruit name: {{ fruit.name }} </h3></li>
+            <li><h3> Fruit price: {{ fruit.price }} </h3></li>
+            <li><h3> Fruit quantity: {{ fruit.quantity }} </h3></li>
+            <li><h3> Fruit is_published: {{ fruit.is_published }} </h3></li>
+        </ul> 
+    <hr> 
+
+    {% endfor %}
+
+<br>
+    
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    
+</head>
+<body>
+
+
+
+    <h1 style="text-align: center;color: white; background-color: black;border-radius: 30px 0px 30px 0px; box-shadow: 10px 10px 10px;">Welcome to HomePage</h1>
+
+
+<hr>
+{% for category in categories %}
+<div>
+    <a href="drink"><h2>{{ category.name }} </h2> </a>
+</div>    
+
+{% endfor %}
+<hr>
+
+
+<hr>
+{% for product in products %}
+    <ul>
+        <li>Product name: {{product.name}}</li>
+        <li>Product quantity: {{product.quantity}}</li>
+        <li>Product price: {{product.price}}</li>
+        <li>Product created: {{product.created}}</li>
+        <li>Product category: {{product.category}}</li>
+
+    </ul>
+
+<hr>
+{% endfor %}
+
+
+</body>
+</html>

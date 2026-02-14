@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {{ title }} </title>
+</head>
+<body>
+
+    <h1 style=" color: rgb(39, 73, 222); text-align: center; background-color: rgb(215, 230, 10); box-shadow: 30px 10px 30px; border-radius: 40px 10px 40px 10px;"> Bread Products  </h1>
+
+<br>
+
+    {% for bread in products %}
+    <hr>
+        <ul>
+            <li><h3> Bread name: {{ bread.name }} </h3></li>
+            <li><h3> Bread price: {{ bread.price }} </h3></li>
+            <li><h3> Bread quantity: {{ bread.quantity }} </h3></li>
+            <li><h3> Bread is_published: {{ bread.is_published }} </h3></li>
+        </ul>  
+    <hr>
+    {% endfor %}
+
+
+<br>
+    
+</body>
+</html>
